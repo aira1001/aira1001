@@ -7,7 +7,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:312e81,100:7c3aed&height=190&section=header&text=Dinda%20K&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20Developer%20%7C%20Backend%20Engineering&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Adinda Khaerani profile banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:312e81,100:7c3aed&height=190&section=header&text=Dinda%20K&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20Developer%20%7C%20Backend%20Engineering&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="profile banner"/>
 
 <!-- <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1100&color=A78BFA&center=true&vCenter=true&width=650&lines=Fullstack+Developer;Backend+%26+API+Development;Building+useful%2C+scalable+web+applications;Always+learning%2C+always+building" alt="Typing introduction"/> -->
 
@@ -18,7 +18,7 @@
 **Build • Learn • Grow**
 
 [![Email](https://img.shields.io/badge/Email-khaeranidinda5%40gmail.com-7c3aed?style=flat-square&logo=gmail&logoColor=white)](mailto:khaeranidinda5@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Adinda%20Khaerani-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dinda%20K-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adinda-khaerani-857b17202/)
 
 </div>
 
