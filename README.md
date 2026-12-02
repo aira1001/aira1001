@@ -104,9 +104,6 @@ Score: **92.05 / 100**
 - **Languages:** Indonesian (Native), English, Deutsch
 - **Interests:** Web Development, Data Analytics, Singing
 
-## 📈 GitHub Overview
-
-> Replace `aira1001` in the image URLs with your GitHub username to show your own activity.
 
 <div align="center">
 
