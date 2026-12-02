@@ -7,7 +7,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:312e81,100:7c3aed&height=190&section=header&text=Adinda%20Khaerani&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20Developer%20%7C%20Backend%20Engineering&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Adinda Khaerani profile banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:312e81,100:7c3aed&height=190&section=header&text=Dinda K&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20Developer%20%7C%20Backend%20Engineering&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Adinda Khaerani profile banner"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1100&color=A78BFA&center=true&vCenter=true&width=650&lines=Fullstack+Developer;Backend+%26+API+Development;Building+useful%2C+scalable+web+applications;Always+learning%2C+always+building" alt="Typing introduction"/>
 
@@ -120,7 +120,7 @@ Score: **92.05 / 100**
 I'm open to connecting with developers, collaborating on interesting projects, and exploring new opportunities.
 
 - 📧 Email: [khaeranidinda5@gmail.com](mailto:khaeranidinda5@gmail.com)
-- 💼 LinkedIn: [Adinda Khaerani](YOUR_LINKEDIN_URL)
+- 💼 LinkedIn: https://www.linkedin.com/in/adinda-khaerani-857b17202/
 
 <div align="center">
 
